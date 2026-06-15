@@ -1,7 +1,9 @@
 # 一、项目概述
 
+---
 
-[video(video-DUNl5MVB-1781513929495)(type-csdn)(url-https://live.csdn.net/v/embed/531165)(image-https://i-blog.csdnimg.cn/direct/1c023c43e4a54395bb85d22275a52bc8.png)(title-基于springboot+vue大巴车车票预定系统)]
+# 资料获取  点击  [**《基于springboot+vue大巴车车票预定系统》资料**](https://nwqbsc0rm1n.feishu.cn/docx/QnFZdiPRloKSzwxY7hdc6MLUnlb)
+---
 
 
 
